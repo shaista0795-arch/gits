@@ -6,8 +6,8 @@ public class gitbash1 {
 		// TODO Auto-generated method stub
 String s="aabbacc";
 int a=2;
-String s="aabbacc";
-int a=2;
+String s="rhrthtrh";
+int a=45;
 	}
 
 }
